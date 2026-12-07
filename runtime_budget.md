@@ -18,7 +18,7 @@
 | Ten seeds | 10 | 0.6 min |
 
 Fill in the Week 5 plan here and check it against the numbers above:
-- Planned Week 5 runs: dunno yet
+- Planned Week 5 runs: 2 FedAvg candidates (1 and 3 local epochs), 1 mixing control and 2 centralized learning-rate runs
 - Total time: one 50-round run takes about 4 seconds, so even ten seeds take well under a minute
 - Fits the time I have: as long as the Week 5 runs are of similar siz
 

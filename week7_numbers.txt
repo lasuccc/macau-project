@@ -1,0 +1,181 @@
+
+===== Week 5 frozen settings  (frozen_config.json)
+{
+ "frozen_at": "2026-11-24T22:23:12",
+ "note": "Frozen from validation results only. Test users had not been scored at this point.",
+ "selection_rule": "Federated: highest best-round validation macro F1; tie goes to fewer local epochs. Best round = highest validation macro F1, tie keeps the earlier round. Central: Week 3 rule.",
+ "seed": 42,
+ "central": {
+  "checkpoint": "mlp_selected.pt",
+  "lr": 0.03,
+  "best_epoch": 49,
+  "epochs_trained": 50,
+  "val_macro_f1": 0.9255558419686868,
+  "optimizer_steps_to_best": 39641,
+  "optimizer_steps_total": 40450,
+  "examples_to_best": 2536975,
+  "examples_total": 2588750,
+  "runtime_s": 9.6
+ },
+ "federated": {
+  "candidate_local_epochs": 3,
+  "checkpoint": "candidate_E3_best.pt",
+  "lr": 0.03,
+  "clients_per_round": 10,
+  "rounds_cap": 50,
+  "selected_round": 46,
+  "val_macro_f1": 0.8666683945048934
+ },
+ "all_candidates": [
+  {
+   "candidate_local_epochs": 3,
+   "lr": 0.03,
+   "clients_per_round": 10,
+   "rounds_cap": 50,
+   "seed": 42,
+   "best_round": 46,
+   "best_val_macro_f1": 0.8666683945048934,
+   "best_val_accuracy": 0.8673114792076915,
+   "last_val_macro_f1": 0.8553744138078457,
+   "optimizer_steps_to_best": 31740,
+   "optimizer_steps_total": 34500,
+   "examples_total": 2157027,
+   "runtime_total_s": 7.18696962291142,
+   "best_checkpoint_id": "fe7623c9b6c1"
+  },
+  {
+   "candidate_local_epochs": 1,
+   "lr": 0.03,
+   "clients_per_round": 10,
+   "rounds_cap": 50,
+   "seed": 42,
+   "best_round": 48,
+   "best_val_macro_f1": 0.8077094913685542,
+   "best_val_accuracy": 0.8118846287501448,
+   "last_val_macro_f1": 0.7936076299857325,
+   "optimizer_steps_to_best": 11040,
+   "optimizer_steps_total": 11500,
+   "examples_total": 719009,
+   "runtime_total_s": 4.537232665985357,
+   "best_checkpoint_id": "bf92ea963ec9"
+  }
+ ],
+ "data": {
+  "train_window_hash": "454451ed45b73e9cdaec1434d0bb66074994d1240aba8ff9f0197608b4457a20",
+  "val_window_hash": "928fa3b2fa168925f83a034d1e2f0114352e757b0eed4d3af07f8f5a4851f6b0",
+  "test_window_id_hash": "16c8d4aeacff160caf2ace46d586ce12fc22c51552044d54e386b2b69829b86d",
+  "split_manifest_hash": "2ad320eed81d12c2584112b22bf8206d88810f06032ae879eca547220c536513",
+  "window_manifest_file_hash": "d44f3a4d3f00411e60486d8fa0f6c53e2e939c9a1f99a281536c37b0649b603c"
+ },
+ "file_sha256": {
+  "mlp_selected.pt": "bdf7d3b4404a7c9ed33eb41c22116fc995dffad4a1262d53ff131331a6ec75cf",
+  "candidate_E3_best.pt": "c5c77edc1d2dc640c70ca5c100f06491b10c267be62b20ed7aaec61e1b44366b",
+  "candidates_validation_summary.csv": "0cca97884b3306926322840ba483d435663acb1009e9e75b6b6b4e66ce6db8f7",
+  "mlp_selection.json": "6a388a80aaadb18d8b554f624f4f84b9748d9b3850a94c20cbd62ff197a2e7b8",
+  "scaler.json": "f1da349dc2e271bb7ac8f0f99fc10586800dddade5051a522f895197aee2299f",
+  "evaluation_contract.json": "5bb4fc283ef68bf52520c3feb0ce266ee05617a44cec41438c1b66983b45c021",
+  "candidate_E1_history.csv": "edcec2a7aa83b7f0b469792e5a9fd5f327c504395fd1fcb5d658e0072995e2da",
+  "candidate_E3_history.csv": "7d572ba76046917a400
+
+===== Week 5 main comparison  (main_results.csv)
+           model      split  n_eval_windows  n_eval_users eval_manifest_hash  accuracy  macro_f1_pooled  macro_f1_user_mean  recall_still  recall_walking  recall_crutches  recall_walker  recall_manual  recall_electric training_unit  units_selected  units_trained  local_epochs  clients_per_round   lr  optimizer_steps_to_selected  optimizer_steps_total  examples_to_selected  examples_total  runtime_s_total  train_users  train_windows  seed
+     Central MLP validation           17266            12   928fa3b2fa168925  0.925692         0.925556            0.924748      0.924306        0.979167         0.876042       0.919764       0.925784         0.929093        epochs              49             50           NaN                NaN 0.03                        39641                  40450               2536975         2588750             9.60           36          51775    42
+     Central MLP       test           17274            12   16c8d4aeacff160c  0.920458         0.920509            0.919237      0.902295        0.974644         0.943403       0.853074       0.932986         0.916319        epochs              49             50           NaN                NaN 0.03                        39641                  40450               2536975         2588750             9.60           36          51775    42
+FedAvg MLP (E=3) validation           17266            12   928fa3b2fa168925  0.867311         0.866668            0.864927      0.909028        0.947917         0.812153       0.820076       0.925087         0.789712        rounds              46             50           3.0               10.0 0.03                        31740                  34500               1984578         2157027             7.19           36          51775    42
+FedAvg MLP (E=3)       test           17274            12   16c8d4aeacff160c  0.874609         0.873895            0.872460      0.905076        0.936089         0.893403       0.734630       0.961458         0.817014        rounds              46             50           3.0               10.0 0.03                        31740                  34500               1984578         2157027             7.19           36          51775    42
+
+===== Natural versus mixed clients  (natural_vs_mixed.csv)
+          condition  training_seed  mix_seed  local_epochs   lr  rounds  clients  clients_per_round  train_windows  best_round  val_macro_f1_best  val_macro_f1_last  test_macro_f1_pooled  test_macro_f1_user_mean  test_accuracy  test_windows  test_users  optimizer_steps_total  examples_total  runtime_s checkpoint_id
+            natural           42.0       NaN           3.0 0.03    50.0     36.0               10.0        51775.0        46.0           0.866668           0.855374              0.873895                 0.872460       0.874609       17274.0        12.0                34500.0       2157027.0       8.07  fe7623c9b6c1
+              mixed           42.0      42.0           3.0 0.03    50.0     36.0               10.0        51775.0        46.0           0.871675           0.870766              0.886770                 0.885109       0.887171       17274.0        12.0                34500.0       2157027.0       7.37  dfa9343444a7
+mixed minus natural            NaN       NaN           NaN  NaN     NaN      NaN                NaN            NaN         NaN           0.005007           0.015391              0.012875                 0.012649       0.012562           NaN         NaN                    NaN             NaN        NaN           NaN
+
+===== Centralized validation selection  (mlp_selection.json)
+{
+ "selected_lr": 0.03,
+ "selected_model": "mlp_lr0.03",
+ "runs": {
+  "0.01": {
+   "best_epoch": 48,
+   "val_macro_f1": 0.9100461262724432,
+   "train_macro_f1": 0.9498091052884265,
+   "updates_per_epoch": 809,
+   "updates_to_best": 38832,
+   "total_updates": 40450,
+   "runtime_s": 9.7
+  },
+  "0.03": {
+   "best_epoch": 49,
+   "val_macro_f1": 0.9255558419686868,
+   "train_macro_f1": 0.962920809287572,
+   "updates_per_epoch": 809,
+   "updates_to_best": 39641,
+   "total_updates": 40450,
+   "runtime_s": 9.6
+  }
+ }
+}
+
+===== Runtime and budget  (runtime_budget.md)
+# Runtime budget
+
+## What I measured
+- Rounds run: 10 (seed 42, learning rate 0.03, 10 clients per round, 1 local epoch)
+- First round: 0.82 s (includes warm-up, so I left it out of the steady-state average)
+- Steady-state round, mean of rounds 2 to 10: 0.07 s
+  (training 0.04 s, validation scoring 0.03 s)
+- Slowest round: 0.82 s
+
+## Estimate for a 50-round run
+0.07 s x 50 = 3 s, about 0.1 minutes
+
+| Plan | Runs | Estimated time |
+|---|---|---|
+| One 50-round run | 1 | 0.1 min |
+| Three seeds | 3 | 0.2 min |
+| Five seeds | 5 | 0.3 min |
+| Ten seeds | 10 | 0.6 min |
+
+Fill in the Week 5 plan here and check it against the numbers above:
+- Planned Week 5 runs: dunno yet
+- Total time: one 50-round run takes about 4 seconds, so even ten seeds take well under a minute
+- Fits the time I have: as long as the Week 5 runs are of similar siz
+
+## Hardware and settings
+- Machine: Apple M2, 8 logical cores
+- OS: macOS-26.5.1-arm64-arm-64bit
+- Python 3.11.18, PyTorch 2.15.0
+- PyTorch threads: 1 (set to 1 on purpose)
+- Device: CPU
+
+## Caveat
+The estimate comes from 9 rounds. Rounds with different clients can take a little more or less time, because clients have different numbers of windows.
+
+
+===== Week 6 validation search  (personalization_validation_search.csv)
+ candidate    lr  epochs  n_users  mean_user_query_macro_f1  std_user_query_macro_f1  min_user  max_user  mean_change_vs_none  users_improved  users_worse  users_tied  pooled_query_macro_f1  mean_optimizer_steps  mean_support_windows  total_query_windows start_state_id
+      none   NaN       0       12                  0.864001                 0.037759  0.780544  0.934374             0.000000               0            0          12               0.866087                   0.0            287.416667                13703   fe7623c9b6c1
+lr0.001_E1 0.001       1       12                  0.864740                 0.037503  0.781468  0.935299             0.000740               7            2           3               0.866826                   5.0            287.416667                13703   fe7623c9b6c1
+ lr0.01_E1 0.010       1       12                  0.872435                 0.038122  0.789053  0.945359             0.008435              11            1           0               0.874180                   5.0            287.416667                13703   fe7623c9b6c1
+ lr0.01_E3 0.010       3       12                  0.883924                 0.039347  0.795154  0.954346             0.019923              12            0           0               0.885341                  15.0            287.416667                13703   fe7623c9b6c1
+
+===== Week 6 test summary  (personalization_test_summary.csv)
+ n_users selected_candidate  mean_baseline_macro_f1  mean_adapted_macro_f1  mean_user_change  median_user_change  sd_user_change  users_improved  users_worse  users_tied  bootstrap_ci95_low  bootstrap_ci95_high  bootstrap_resamples  bootstrap_seed  pooled_query_macro_f1_baseline  pooled_query_macro_f1_adapted  total_query_windows  total_support_windows  mean_support_minutes_per_user
+      12          lr0.01_E3                0.873969               0.891544          0.017576            0.009389        0.019994              11            1           0            0.008275              0.02965                10000              42                        0.875875                       0.893116                13706                   3451                      23.965278
+
+===== Users per split  (split_manifest.csv)
+split
+excluded    60
+test        12
+train       36
+val         12
+
+===== Windows per split and status  (window_manifest.csv.gz + split_manifest.csv)
+status      kept
+split           
+excluded   83638
+test       34547
+train     103020
+val        34542
+
+Done. Paste this whole output back to Claude.
