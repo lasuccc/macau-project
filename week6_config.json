@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "support_fraction": 0.2,
+  "time_tolerance_s": 1e-06,
+  "tie_tolerance": 1e-12,
+  "bootstrap_resamples": 10000,
+  "candidates": [
+    {"id": "none",        "lr": null,  "epochs": 0},
+    {"id": "lr0.001_E1",  "lr": 0.001, "epochs": 1},
+    {"id": "lr0.01_E1",   "lr": 0.01,  "epochs": 1},
+    {"id": "lr0.01_E3",   "lr": 0.01,  "epochs": 3}
+  ]
+}

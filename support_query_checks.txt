@@ -1,0 +1,10 @@
+PASS  every validation and test window has exactly one role (support, query or purged)  (34540 windows)
+PASS  only validation and test users appear; no training user
+PASS  the windows match the Week 3 validation and test hashes (nothing added or lost)
+PASS  support ends before query starts in every segment (source timestamps)
+PASS  no raw sample row is shared between support and query in any segment
+PASS  raw row numbers increase with time inside every segment (so the row check is meaningful)
+PASS  every user has at least one support window and one query window
+INFO  purged windows: 16 cross the boundary, 215 share a raw row with support
+INFO  support windows 6900, query windows 27409, support share 0.201
+INFO  users missing an activity in support: 0

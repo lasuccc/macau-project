@@ -1,0 +1,60 @@
+{
+  "frozen_at": "2026-12-07T19:35:01",
+  "note": "Frozen from validation users only. No test query window had been scored at this point.",
+  "support_query": {
+    "support_fraction": 0.2,
+    "unit": "first fraction of each continuous segment in source time",
+    "boundary": "segment start + fraction x (last window end - first window start); windows that cross it are purged",
+    "extra_purge": "a query window that shares a raw sample row with a support window is purged",
+    "manifest_sha256": "fd8834e4e5ac938819dc73b03f56206de3de2231099d50fbf9dbb029817ee2bb"
+  },
+  "adaptation": {
+    "optimizer": "SGD, no momentum, fresh for every user",
+    "batch_size": 64,
+    "loss": "cross-entropy",
+    "start": "a fresh copy of the same Week 5 FedAvg checkpoint for every user",
+    "data": "that user's support windows only",
+    "preprocessing": "Week 3 training-only scaler, unchanged",
+    "seed": 42,
+    "start_checkpoint": "candidate_E3_best.pt",
+    "start_checkpoint_sha256": "c5c77edc1d2dc640c70ca5c100f06491b10c267be62b20ed7aaec61e1b44366b",
+    "start_state_id": "fe7623c9b6c1"
+  },
+  "candidates": [
+    {
+      "id": "none",
+      "lr": null,
+      "epochs": 0
+    },
+    {
+      "id": "lr0.001_E1",
+      "lr": 0.001,
+      "epochs": 1
+    },
+    {
+      "id": "lr0.01_E1",
+      "lr": 0.01,
+      "epochs": 1
+    },
+    {
+      "id": "lr0.01_E3",
+      "lr": 0.01,
+      "epochs": 3
+    }
+  ],
+  "selection_rule": "highest mean validation-user query macro F1; tie goes to no adaptation, then smaller lr, then fewer epochs",
+  "selected": {
+    "candidate": "lr0.01_E3",
+    "lr": 0.01,
+    "epochs": 3,
+    "mean_validation_query_macro_f1": 0.8839239893715797
+  },
+  "search_table_sha256": "685bea5061f4072ac13a3362be2ac8d340cb97fa8e26e7dd3cf9bbf5ee07c7a3",
+  "scaler_sha256": "f1da349dc2e271bb7ac8f0f99fc10586800dddade5051a522f895197aee2299f",
+  "data_hashes": {
+    "train_window_hash": "454451ed45b73e9cdaec1434d0bb66074994d1240aba8ff9f0197608b4457a20",
+    "val_window_hash": "928fa3b2fa168925f83a034d1e2f0114352e757b0eed4d3af07f8f5a4851f6b0",
+    "test_window_id_hash": "16c8d4aeacff160caf2ace46d586ce12fc22c51552044d54e386b2b69829b86d"
+  },
+  "week5_frozen_config_sha256": "d9020f6786c8b444f827cf2ec194d99743f27a8ede7999968e6c347a6fc67bdc"
+}

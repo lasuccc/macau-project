@@ -1,0 +1,16 @@
+PASS  no raw-sample overlap between support and query (source times and raw rows, every segment)
+PASS  the manifest is the one that was frozen
+PASS  every user (validation and test, every candidate) started from the same global checkpoint  (id fe7623c9b6c1)
+PASS  the start checkpoint file is unchanged since the freeze
+PASS  test: baseline and adapted predictions cover exactly the frozen query windows, in the same rows  (13706 windows)
+PASS  validation: every candidate predicts exactly the frozen query windows  (13703 windows)
+PASS  the search table uses validation users only
+PASS  the frozen choice follows the written rule applied to the validation search table  (lr0.01_E3)
+PASS  the protocol was frozen before the first test query was scored  (frozen 2026-12-07T19:35:01, first test access 2026-12-07T19:35:11)
+PASS  test adaptation used exactly the support windows (step counts match support sizes)
+PASS  every per-user test score is reproduced from the saved predictions  (max difference 1.1e-16)
+PASS  the mean user change in the summary matches the per-user table
+PASS  every validation search score is reproduced from the saved predictions  (max difference 1.1e-16)
+PASS  adapting user 61 first does not change user 67's result, and the start checkpoint is unchanged
+PASS  each saved adapted test checkpoint matches its recorded state ID (one separate checkpoint per user)  (12 checkpoints)
+PASS  the same fixed six-class list is used for every metric
