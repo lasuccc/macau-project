@@ -18,7 +18,7 @@ pd.set_option("display.width", 160)
 def section(title):
     if PAUSE:
         input("\n[Enter for the next part] ")
-    print("\n" + "=" * 78 + f"\n{title}\n" + "=" * 78)
+    print(f"\n{title}\n")
 
 
 frozen = json.loads((HERE / "frozen_config.json").read_text())
@@ -122,10 +122,4 @@ for line in (HERE / "test_access_log.txt").read_text().strip().splitlines():
     print("  " + line)
 print("Validation users chose every setting. Test users were scored only after each freeze.")
 
-section("7. What this simulation is not")
-for s in ["All clients ran on one laptop, one after another, so there was no network, no delay and no client dropping out.",
-          "Clients were whole people with clean labels. Real devices would have unlabeled, messy data and uneven battery and connection.",
-          "No privacy protection beyond keeping data local: no secure aggregation, no differential privacy.",
-          "One seed, 36 training clients, 12 test users. The numbers describe this run; they are not a tested claim about every setting."]:
-    print("- " + s)
 print("\nEnd of demo.")

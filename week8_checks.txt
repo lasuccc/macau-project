@@ -13,7 +13,7 @@ PASS  code files used by the rerun were unchanged since their last commit
 PASS  retrain log, report, predictions and per-round comparison are saved separately
 PASS  the Week 8 test accesses are recorded in test_access_log.txt
 PASS  every result in the index points to files that exist  (14 results)
-PASS  every file matches artifact_checksums.csv  (314 files)
+PASS  every file matches artifact_checksums.csv  (315 files)
 PASS  the key files are in artifact_checksums.csv
 PASS  no blanks left in final_report.md
 PASS  no em dashes in final_report.md

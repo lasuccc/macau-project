@@ -6,3 +6,5 @@
 2026-12-08T12:14:55  week8_retrain.py (clean copy reproduction/clean_run)  test windows 17274 hash 16c8d4aeacff160c
 2026-12-08T12:31:33  week8_demo.py  test windows 17274  hash 16c8d4aeacff160c
 2026-12-08T12:31:51  week8_demo.py  test windows 17274  hash 16c8d4aeacff160c
+2026-12-08T13:54:33  week8_demo.py  test windows 17274  hash 16c8d4aeacff160c
+2026-12-08T14:25:29  week8_demo.py  test windows 17274  hash 16c8d4aeacff160c

@@ -1,7 +1,6 @@
 
-==============================================================================
 1. The data and why the split is by user
-==============================================================================
+
 split
 excluded    60
 test        12
@@ -11,16 +10,14 @@ Users in more than one split: 0
 One person's windows look alike. If the same person sat in training and test, the test score would be too high.
 So every person is in exactly one split, and FedAvg clients are training users only.
 
-==============================================================================
 2. Load the saved preprocessing and the two saved models
-==============================================================================
+
 scaler.json: 30 features, fitted on training users only
 Central MLP        selected_central.pt  checkpoint a569b796f300  file matches the frozen record: yes
 FedAvg MLP (E=3)   selected_fedavg.pt   checkpoint fe7623c9b6c1  file matches the frozen record: yes
 
-==============================================================================
 3. Predict held-out examples (test users, never used for training or choosing settings)
-==============================================================================
+
 Example: window 62_still_watch_outdoor_s0_w0
   first 3 raw features:    [ 0.0135  0.0604 -0.1708] ['LAccX_mean', 'LAccX_std', 'LAccX_min']
   after the saved scaler:  [ 0.1937 -1.0075  0.9728]
@@ -34,9 +31,8 @@ true activity     Central MLP FedAvg MLP (E=3)
        manual   manual (1.00)    manual (0.93)
      electric electric (1.00)  electric (0.88)
 
-==============================================================================
 4. The main results (all from saved files)
-==============================================================================
+
            model  n_eval_windows  n_eval_users  accuracy  macro_f1_pooled  macro_f1_user_mean
      Central MLP           17274            12    0.9205           0.9205              0.9192
 FedAvg MLP (E=3)           17274            12    0.8746           0.8739              0.8725
@@ -51,9 +47,8 @@ Personalization, 12 test users, query windows only: 0.8740 -> 0.8915 (11 improve
 Week 8 independent retrain of the FedAvg run: EXACT
 Phone versus watch: not compared; pairing audit failed (29.2% of pairs, 80% needed). See pairing_audit_week7.md.
 
-==============================================================================
 5. One FedAvg round, recomputed live (round 1 of the selected E=3 run)
-==============================================================================
+
 Start: the shared initial model (checkpoint 67d0880f7bb2). The server picks 10 of 36 clients at random (seed 42).
   client   66:  1440 windows, 3 local epoch(s),  69 SGD steps, local loss 1.281, weight 0.100
   client   68:  1440 windows, 3 local epoch(s),  69 SGD steps, local loss 1.238, weight 0.100
@@ -71,9 +66,8 @@ Saved Week 5 history, round 1: checkpoint f9729945080f, validation macro F1 0.46
 Same as the saved run: YES
 Only model weights travel between clients and server. The raw windows never leave the client.
 
-==============================================================================
 6. Validation versus testing
-==============================================================================
+
 Week 5 settings frozen: 2026-11-24T22:23:12
 Week 6 protocol frozen: 2026-12-07T19:35:01
 Every time the test users were opened (test_access_log.txt):
@@ -84,14 +78,9 @@ Every time the test users were opened (test_access_log.txt):
   2026-12-08T12:14:25  week8_replay.py  test windows 17274  hash 16c8d4aeacff160c
   2026-12-08T12:14:55  week8_retrain.py (clean copy reproduction/clean_run)  test windows 17274 hash 16c8d4aeacff160c
   2026-12-08T12:31:33  week8_demo.py  test windows 17274  hash 16c8d4aeacff160c
+  2026-12-08T12:31:51  week8_demo.py  test windows 17274  hash 16c8d4aeacff160c
+  2026-12-08T13:54:33  week8_demo.py  test windows 17274  hash 16c8d4aeacff160c
+  2026-12-08T14:25:29  week8_demo.py  test windows 17274  hash 16c8d4aeacff160c
 Validation users chose every setting. Test users were scored only after each freeze.
-
-==============================================================================
-7. What this simulation is not
-==============================================================================
-- All clients ran on one laptop, one after another, so there was no network, no delay and no client dropping out.
-- Clients were whole people with clean labels. Real devices would have unlabeled, messy data and uneven battery and connection.
-- No privacy protection beyond keeping data local: no secure aggregation, no differential privacy.
-- One seed, 36 training clients, 12 test users. The numbers describe this run; they are not a tested claim about every setting.
 
 End of demo.
