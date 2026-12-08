@@ -1,0 +1,166 @@
+{
+  "recorded_at": "2026-12-08T12:14:01",
+  "python": "3.11.18",
+  "python_executable_name": "python",
+  "conda_env": "fedhar",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "cpu_count": 8,
+  "torch_threads_used_by_scripts": 1,
+  "device": "CPU",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.17.1",
+    "torch": "2.15.0",
+    "matplotlib": "3.11.2"
+  },
+  "dataset": {
+    "name": "HAR-PMD",
+    "dataset_doi": "10.5281/zenodo.7939223",
+    "paper_doi": "10.1038/s41597-025-06527-y",
+    "licence": "CC BY 4.0",
+    "raw_data": "not in the repo (7.3 GB); see README.md for the download"
+  },
+  "required_inputs": [
+    {
+      "file": "baseline_common.py",
+      "present": true,
+      "bytes": 4815,
+      "sha256": "5e95bf885791786d04267c790cd2eee40f71cf80563130cca02c7344b88f8d78"
+    },
+    {
+      "file": "fedavg_common.py",
+      "present": true,
+      "bytes": 4568,
+      "sha256": "5beec0ed35a9e470af17a14245dd3cda854b5b9df812bc0e59fd8ef3495b7120"
+    },
+    {
+      "file": "week5_common.py",
+      "present": true,
+      "bytes": 6650,
+      "sha256": "34a45191981cdc5b6385c1bc8dbea5ac8011a13ca863c1f396b322d08f0f560d"
+    },
+    {
+      "file": "week5_candidates.py",
+      "present": true,
+      "bytes": 3150,
+      "sha256": "d4d62906fca6bb31aa603bc114f1550420fc4b3624f0da8199b83cc20f99db57"
+    },
+    {
+      "file": "preprocessing_config.json",
+      "present": true,
+      "bytes": 1256,
+      "sha256": "20c58a11ff58fba942679a0c6ab369c7778247eb4c3a784416c8e77b543cf411"
+    },
+    {
+      "file": "baseline_config.json",
+      "present": true,
+      "bytes": 392,
+      "sha256": "d69f7845707346d6939f0e5599521a2bf35bb68f4a30231dc3daec2ebc8d4fe2"
+    },
+    {
+      "file": "week5_config.json",
+      "present": true,
+      "bytes": 170,
+      "sha256": "7fdf8adece575c62a19fa17f30043dcfaf0b41728796133b8db4ec40433272f2"
+    },
+    {
+      "file": "feature_columns.txt",
+      "present": true,
+      "bytes": 291,
+      "sha256": "424721f66c2cf79089cd86e439e2afe410171f47a821ccc0f45d9578d57c7517"
+    },
+    {
+      "file": "features_watch.csv.gz",
+      "present": true,
+      "bytes": 11649239,
+      "sha256": "1fbb3430b53c03908a5b74a0d13800d5391bb4eb9efbe0008173db8aec8b3b1e"
+    },
+    {
+      "file": "window_manifest.csv.gz",
+      "present": true,
+      "bytes": 4290821,
+      "sha256": "d44f3a4d3f00411e60486d8fa0f6c53e2e939c9a1f99a281536c37b0649b603c"
+    },
+    {
+      "file": "split_manifest.csv",
+      "present": true,
+      "bytes": 5865,
+      "sha256": "2ad320eed81d12c2584112b22bf8206d88810f06032ae879eca547220c536513"
+    },
+    {
+      "file": "scaler.json",
+      "present": true,
+      "bytes": 2024,
+      "sha256": "f1da349dc2e271bb7ac8f0f99fc10586800dddade5051a522f895197aee2299f"
+    },
+    {
+      "file": "evaluation_contract.json",
+      "present": true,
+      "bytes": 1924,
+      "sha256": "5bb4fc283ef68bf52520c3feb0ce266ee05617a44cec41438c1b66983b45c021"
+    },
+    {
+      "file": "mlp_initial_state.pt",
+      "present": true,
+      "bytes": 12033,
+      "sha256": "82914526a64f40a44a03b214763b49baaf03eb7c16b5218e19952f52ac1bd2c3"
+    },
+    {
+      "file": "mlp_selection.json",
+      "present": true,
+      "bytes": 516,
+      "sha256": "6a388a80aaadb18d8b554f624f4f84b9748d9b3850a94c20cbd62ff197a2e7b8"
+    },
+    {
+      "file": "candidate_E1_history.csv",
+      "present": true,
+      "bytes": 13453,
+      "sha256": "edcec2a7aa83b7f0b469792e5a9fd5f327c504395fd1fcb5d658e0072995e2da"
+    },
+    {
+      "file": "candidate_E3_best.pt",
+      "present": true,
+      "bytes": 12097,
+      "sha256": "c5c77edc1d2dc640c70ca5c100f06491b10c267be62b20ed7aaec61e1b44366b"
+    },
+    {
+      "file": "candidate_E3_history.csv",
+      "present": true,
+      "bytes": 13530,
+      "sha256": "7d572ba76046917a400088ce07e8065d587a86caea458fb633ac11ced53e06da"
+    },
+    {
+      "file": "candidates_validation_summary.csv",
+      "present": true,
+      "bytes": 473,
+      "sha256": "0cca97884b3306926322840ba483d435663acb1009e9e75b6b6b4e66ce6db8f7"
+    },
+    {
+      "file": "mlp_selected.pt",
+      "present": true,
+      "bytes": 12111,
+      "sha256": "bdf7d3b4404a7c9ed33eb41c22116fc995dffad4a1262d53ff131331a6ec75cf"
+    },
+    {
+      "file": "frozen_config.json",
+      "present": true,
+      "bytes": 3217,
+      "sha256": "d9020f6786c8b444f827cf2ec194d99743f27a8ede7999968e6c347a6fc67bdc"
+    },
+    {
+      "file": "selected_central.pt",
+      "present": true,
+      "bytes": 12111,
+      "sha256": "bdf7d3b4404a7c9ed33eb41c22116fc995dffad4a1262d53ff131331a6ec75cf"
+    },
+    {
+      "file": "selected_fedavg.pt",
+      "present": true,
+      "bytes": 12097,
+      "sha256": "c5c77edc1d2dc640c70ca5c100f06491b10c267be62b20ed7aaec61e1b44366b"
+    }
+  ]
+}

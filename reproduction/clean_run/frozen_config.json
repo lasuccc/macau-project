@@ -1,0 +1,12 @@
+{
+  "frozen_at": "2026-12-08T12:14:53",
+  "note": "Clean-copy freeze from this copy's validation results only, before its test scoring.",
+  "selection_rule": "highest best-round validation macro F1; tie goes to fewer local epochs; best round = highest validation macro F1, tie keeps the earlier round",
+  "federated": {
+    "candidate_local_epochs": 3,
+    "checkpoint": "candidate_E3_best.pt",
+    "selected_round": 46,
+    "val_macro_f1": 0.8666683945048934,
+    "checkpoint_id": "fe7623c9b6c1"
+  }
+}

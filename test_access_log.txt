@@ -2,3 +2,7 @@
 2026-11-24T22:42:45  week5_mixing.py  test windows 17274  hash 16c8d4aeacff160c
 2026-11-24T22:49:58  week5_mixing.py  test windows 17274  hash 16c8d4aeacff160c
 2026-12-07T19:35:11  week6_test.py  test windows 17274  hash 16c8d4aeacff160c
+2026-12-08T12:14:25  week8_replay.py  test windows 17274  hash 16c8d4aeacff160c
+2026-12-08T12:14:55  week8_retrain.py (clean copy reproduction/clean_run)  test windows 17274 hash 16c8d4aeacff160c
+2026-12-08T12:31:33  week8_demo.py  test windows 17274  hash 16c8d4aeacff160c
+2026-12-08T12:31:51  week8_demo.py  test windows 17274  hash 16c8d4aeacff160c

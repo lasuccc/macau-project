@@ -1,0 +1,126 @@
+{
+  "name": "clean_run",
+  "started_at": "2026-12-08T12:14:33",
+  "finished_at": "2026-12-08T12:14:55",
+  "tolerances_frozen_at": "2026-12-08T12:14:17",
+  "outcome": "EXACT",
+  "copied_files": [
+    {
+      "file": "baseline_common.py",
+      "sha256": "5e95bf885791786d04267c790cd2eee40f71cf80563130cca02c7344b88f8d78",
+      "git": "unchanged since commit 95159dd"
+    },
+    {
+      "file": "fedavg_common.py",
+      "sha256": "5beec0ed35a9e470af17a14245dd3cda854b5b9df812bc0e59fd8ef3495b7120",
+      "git": "unchanged since commit 9f30107"
+    },
+    {
+      "file": "week5_common.py",
+      "sha256": "34a45191981cdc5b6385c1bc8dbea5ac8011a13ca863c1f396b322d08f0f560d",
+      "git": "unchanged since commit 6a9249c"
+    },
+    {
+      "file": "week5_candidates.py",
+      "sha256": "d4d62906fca6bb31aa603bc114f1550420fc4b3624f0da8199b83cc20f99db57",
+      "git": "unchanged since commit 6a9249c"
+    },
+    {
+      "file": "week8_clean_eval.py",
+      "sha256": "148ffc11ad008c08988d19997607c37cdc6ceba06381f99b3e3c2b097d5c8eac",
+      "git": "not tracked by git"
+    },
+    {
+      "file": "preprocessing_config.json",
+      "sha256": "20c58a11ff58fba942679a0c6ab369c7778247eb4c3a784416c8e77b543cf411",
+      "git": ""
+    },
+    {
+      "file": "baseline_config.json",
+      "sha256": "d69f7845707346d6939f0e5599521a2bf35bb68f4a30231dc3daec2ebc8d4fe2",
+      "git": ""
+    },
+    {
+      "file": "week5_config.json",
+      "sha256": "7fdf8adece575c62a19fa17f30043dcfaf0b41728796133b8db4ec40433272f2",
+      "git": ""
+    },
+    {
+      "file": "feature_columns.txt",
+      "sha256": "424721f66c2cf79089cd86e439e2afe410171f47a821ccc0f45d9578d57c7517",
+      "git": ""
+    },
+    {
+      "file": "features_watch.csv.gz",
+      "sha256": "1fbb3430b53c03908a5b74a0d13800d5391bb4eb9efbe0008173db8aec8b3b1e",
+      "git": ""
+    },
+    {
+      "file": "window_manifest.csv.gz",
+      "sha256": "d44f3a4d3f00411e60486d8fa0f6c53e2e939c9a1f99a281536c37b0649b603c",
+      "git": ""
+    },
+    {
+      "file": "split_manifest.csv",
+      "sha256": "2ad320eed81d12c2584112b22bf8206d88810f06032ae879eca547220c536513",
+      "git": ""
+    },
+    {
+      "file": "scaler.json",
+      "sha256": "f1da349dc2e271bb7ac8f0f99fc10586800dddade5051a522f895197aee2299f",
+      "git": ""
+    },
+    {
+      "file": "evaluation_contract.json",
+      "sha256": "5bb4fc283ef68bf52520c3feb0ce266ee05617a44cec41438c1b66983b45c021",
+      "git": ""
+    },
+    {
+      "file": "mlp_initial_state.pt",
+      "sha256": "82914526a64f40a44a03b214763b49baaf03eb7c16b5218e19952f52ac1bd2c3",
+      "git": ""
+    },
+    {
+      "file": "mlp_selection.json",
+      "sha256": "6a388a80aaadb18d8b554f624f4f84b9748d9b3850a94c20cbd62ff197a2e7b8",
+      "git": ""
+    }
+  ],
+  "all_checkpoint_ids_identical": true,
+  "run_settings_identical": true,
+  "client_selection_identical": true,
+  "first_divergent_round": {
+    "1": null,
+    "3": null
+  },
+  "max_round_val_macro_f1_abs_diff": 0.0,
+  "original_selection": {
+    "local_epochs": 3,
+    "round": 46,
+    "val_macro_f1": 0.8666683945048934,
+    "checkpoint_id": "fe7623c9b6c1"
+  },
+  "rerun_selection": {
+    "local_epochs": 3,
+    "round": 46,
+    "val_macro_f1": 0.8666683945048934,
+    "checkpoint_id": "fe7623c9b6c1"
+  },
+  "selected_weights_max_abs_diff": 0.0,
+  "test_macro_f1_pooled_original": 0.8738950909238534,
+  "test_macro_f1_pooled_rerun": 0.8738950909238534,
+  "test_accuracy_original": 0.8746092393192081,
+  "test_accuracy_rerun": 0.8746092393192081,
+  "test_prediction_agreement_with_replay": 1.0,
+  "runtime": {
+    "1": {
+      "original_s": 4.537232665985355,
+      "rerun_s": 4.371585961001982
+    },
+    "3": {
+      "original_s": 7.186969622911418,
+      "rerun_s": 7.164451044005544
+    }
+  },
+  "training_wall_time_s": 16.743905667000945
+}

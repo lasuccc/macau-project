@@ -1,0 +1,24 @@
+PASS  environment record, pinned environment and REPRODUCE.md exist
+PASS  full environment export and pip freeze saved
+PASS  every script named in REPRODUCE.md exists in the folder  (42 scripts)
+PASS  no machine-specific paths in the code or configuration files
+PASS  environment_full.yml has no machine-specific 'prefix:' line
+PASS  tolerances were written before the replay and the retrain started  (tolerances 2026-12-08T12:14:17, replay 2026-12-08T12:14:23, retrain 2026-12-08T12:14:33)
+PASS  replayed predictions and metrics match the saved result  (max metric difference 1.1e-16)
+PASS  replay predictions and report are saved
+PASS  the independent training rerun reproduced the selected FedAvg result  (EXACT)
+PASS  the original validation rule picked the same candidate and round again  (E=3, round 46)
+PASS  the clean copy used the same code and inputs as the project folder (checksums)  (16 files)
+PASS  code files used by the rerun were unchanged since their last commit
+PASS  retrain log, report, predictions and per-round comparison are saved separately
+PASS  the Week 8 test accesses are recorded in test_access_log.txt
+PASS  every result in the index points to files that exist  (14 results)
+PASS  every file matches artifact_checksums.csv  (314 files)
+PASS  the key files are in artifact_checksums.csv
+PASS  no blanks left in final_report.md
+PASS  no em dashes in final_report.md
+PASS  the report says which result was retrained and which were only replayed
+PASS  the omitted phone and watch comparison is labeled, with its reason
+PASS  the offline demo ran to the end and its live FedAvg round matched the saved run
+PASS  dataset licence note exists
+PASS  no raw data or zip files are tracked by git

@@ -1,0 +1,9 @@
+{
+  "clean_code": ["baseline_common.py", "fedavg_common.py", "week5_common.py", "week5_candidates.py"],
+  "clean_inputs": ["preprocessing_config.json", "baseline_config.json", "week5_config.json", "feature_columns.txt",
+                   "features_watch.csv.gz", "window_manifest.csv.gz", "split_manifest.csv", "scaler.json",
+                   "evaluation_contract.json", "mlp_initial_state.pt", "mlp_selection.json"],
+  "demo_user": null,
+  "dataset": {"name": "HAR-PMD", "dataset_doi": "10.5281/zenodo.7939223", "paper_doi": "10.1038/s41597-025-06527-y",
+              "licence": "CC BY 4.0", "raw_data": "not in the repo (7.3 GB); see README.md for the download"}
+}

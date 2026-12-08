@@ -1,0 +1,15 @@
+# Pinned from the environment that produced the results (week8_environment.py).
+# Exact Python there: 3.11.18.
+name: fedhar_repro
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - numpy==2.4.6
+      - pandas==3.0.6
+      - scikit-learn==1.9.1
+      - scipy==1.17.1
+      - torch==2.15.0
+      - matplotlib==3.11.2

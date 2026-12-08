@@ -1,0 +1,17 @@
+
+===== 2026-12-08T12:14:34  python -E week5_candidates.py  (folder reproduction/clean_run)
+36 clients, lr 0.03 (fixed), 10 clients per round, 50 rounds, seed 42
+E=1: best validation round 48, macro F1 0.8077, last round 0.7936, 4.4s
+E=3: best validation round 46, macro F1 0.8667, last round 0.8554, 7.2s
+
+Next: python week5_freeze.py
+
+===== exit code 0, 16.7 s
+
+===== 2026-12-08T12:14:50  python -E week8_clean_eval.py  (folder reproduction/clean_run)
+clean copy selected E=3, round 46, validation macro F1 0.8667, checkpoint fe7623c9b6c1
+     split  n_windows  accuracy  macro_f1_pooled  macro_f1_user_mean
+validation      17266    0.8673           0.8667              0.8649
+      test      17274    0.8746           0.8739              0.8725
+
+===== exit code 0, 4.6 s
